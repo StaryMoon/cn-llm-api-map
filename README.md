@@ -55,6 +55,7 @@
 | DeepSeek Platform | DeepSeek API 平台入口。 | [访问](https://platform.deepseek.com/) |
 | 阿里云百炼 DashScope | 通义千问等模型调用与应用开发平台。 | [访问](https://bailian.console.aliyun.com/) |
 | OpenRouter | 多模型聚合平台，适合快速切换 provider。 | [访问](https://openrouter.ai/) |
+| 伍六七API（Vooqi） | 多模型 API 接入，提供公开模型价格目录和接入文档。 | [访问](https://vooqi.xyz/) |
 | Hugging Face Models | 模型权重、demo、社区模型搜索入口。 | [访问](https://huggingface.co/models) |
 | Replicate | 托管模型 API 和 demo 平台。 | [访问](https://replicate.com/) |
 | GroqCloud | 高速推理 API 控制台。 | [访问](https://console.groq.com/) |
