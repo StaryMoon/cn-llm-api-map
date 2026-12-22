@@ -38,6 +38,11 @@
       "多模型聚合平台，适合快速切换 provider。"
     ],
     [
+      "伍六七API（Vooqi）",
+      "https://vooqi.xyz/",
+      "多模型 API 接入，提供公开模型价格目录和接入文档。"
+    ],
+    [
       "Hugging Face Models",
       "https://huggingface.co/models",
       "模型权重、demo、社区模型搜索入口。"
